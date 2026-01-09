@@ -54,8 +54,16 @@ def routing_my(state:dict):
 #需要langGraph<0.3.0
 # 编译图
 app = graph.compile()
+
 # 将生成的图片保存到文件
+print("=" * 50)
+print("正在生成图表图片...")
 graph_png = app.get_graph().draw_mermaid_png()
-with open("edges_case.png", "wb") as f:
+file_path = "edges_case.png"
+with open(file_path, "wb") as f:
     f.write(graph_png)
+
+print(f"✓ 图片已成功保存至: {file_path}")
+print(f"✓ 文件大小: {len(graph_png)} 字节")
+print("=" * 50)
 
