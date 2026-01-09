@@ -65,5 +65,5 @@ with open(file_path, "wb") as f:
 
 print(f"✓ 图片已成功保存至: {file_path}")
 print(f"✓ 文件大小: {len(graph_png)} 字节")
-print("=" * 50)
+
 
